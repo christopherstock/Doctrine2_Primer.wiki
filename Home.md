@@ -41,7 +41,7 @@
 <p>Alternativ kann mit einem Aufruf der Skript-Datei <strong>bin/update_db_schema</strong> das Datenbankschema aktualisiert werden, sofern Änderungen an den Models durchgeführt werden. Wurde noch kein Schema erstellt, so hat ein Aufruf dieser Skriptdatei die identische Funktion wie ein Aufruf des zuvor genannten Skriptes.</p>
 <p>Nach dem initialen Durchlauf eines der beiden Skripte sind alle Tabellen in der Datenbank mit allen Indizes, Primary Keys und Foreign Keys erstellt. Die Tabelle <strong>model_bug_model_product</strong> wurde durch die definierte <strong>n:m</strong>-Beziehung implizit erstellt und die beiden Felder <strong>reporter</strong> und <strong>engineer</strong> durch deren definierte <strong>n:1</strong>-Beziehung um das Postfix <strong>'_id'</strong> erweitert. Somit liegt nun das folgende Schema in der Datenbank vor:</p>
 <p>
-<img src="https://github.com/christopherstock/Doctrine2_Primer/blob/master/_ASSETS/erd/erd1.png">
+<img src="https://github.com/christopherstock/Doctrine2_Primer/blob/master/_ASSETS/erd/erd2.png">
 </p>
 <h2>8. Aufbau der Workshop-Applikation</h2>
 <p>Der Einstiegspunkt für alle Beispiele, die mit der Doctrine API arbeiten, befindet sich in der Datei <strong>/index.php</strong>. Hier wird lediglich der Wert des Get-Parameters <strong>action</strong> ausgelesen und anhand dessen die entsprechende Beispielaktion in der Funktion <strong>Service_Action::perform</strong> aufgerufen.</p>
