@@ -20,9 +20,6 @@
 <h2>3. Erstellen des ERDs</h2>
 <p>Das Entity Relationshop Diagram für die beschriebenen Anforderungen ist in der folgenden Grafik erschichtlich:</p>
 <p>
-  <ac:image ac:border="true" ac:height="400">
-    <ri:attachment ri:filename="erd1.png"/>
-  </ac:image>
 </p>
 <h2>4. Setup Doctrine via Composer</h2>
 <p>Zum Setup von Doctrine benötigen wir den <strong>Dependency Manager</strong> <strong>Composer</strong>. In unserer Projektdatei <strong>/composer.json</strong> sind alle Pakete definiert, die wir zum Betreiben von Doctrine benötigen. Diese werden von Composer automatisch unterhalb des Verzeichnisses <strong>vendor</strong> installiert mittels eines CLI-Aufrufs von <strong>composer install</strong>
